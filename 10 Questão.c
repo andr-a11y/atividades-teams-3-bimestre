@@ -1,0 +1,36 @@
+#include <stdio.h>
+void somaMatrizes(int A[3][3], int B[3][3], int C[3][3]) {
+    int i, j;
+    for (i = 0; i < 3; i++) {
+        for (j = 0; j < 3; j++) {
+            C[i][j] = A[i][j] + B[i][j];
+        }
+    }
+}
+int main() {
+    int A[3][3], B[3][3], C[3][3];
+    int i, j;
+    printf("Digite os elementos da matriz A (3x3):\n");
+    for (i = 0; i < 3; i++) {
+        for (j = 0; j < 3; j++) {
+            printf("A[%d][%d]: ", i, j);
+            scanf("%d", &A[i][j]);
+        }
+    }
+    printf("\nDigite os elementos da matriz B (3x3):\n");
+    for (i = 0; i < 3; i++) {
+        for (j = 0; j < 3; j++) {
+            printf("B[%d][%d]: ", i, j);
+            scanf("%d", &B[i][j]);
+        }
+    }
+    somaMatrizes(A, B, C);
+    printf("\nMatriz C (A + B):\n");
+    for (i = 0; i < 3; i++) {
+        for (j = 0; j < 3; j++) {
+            printf("%d ", C[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
